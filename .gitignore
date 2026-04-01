@@ -1,0 +1,25 @@
+# Eclipse / IDE files
+.metadata/
+.classpath
+.project
+.settings/
+
+# Build folders
+target/
+bin/
+.gradle/
+
+# OS files
+.DS_Store
+Thumbs.db
+# Secrets
+*.env
+application.yml
+
+# IDE
+.metadata/
+.idea/
+.vscode/
+
+# Build
+target/
